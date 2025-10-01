@@ -1,0 +1,105 @@
+/* page basics */
+body {
+  margin: 0;
+  background: #f1f1f1;
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page,
+.wrapper {
+  width: 92%;
+  margin: 40px auto;
+}
+
+/* simple rows using flex */
+.row {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* HERO ROW */
+.hero-row {
+  margin-bottom: 28px;
+}
+
+/* left dark gray block */
+.hero-left {
+  background: #2a2a2a;
+  width: 33%;
+  height: 300px;
+}
+
+/* right black block with text */
+.hero-right {
+  background: #000;
+  color: #fff;
+  width: 65%;
+  height: 300px;
+  padding: 28px 36px;
+  text-align: left;
+}
+
+/* hero text */
+.author {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  color: #d7d7d7;
+}
+
+h1 {
+  margin: 0 0 28px 0;
+  font-size: 56px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: #fff;
+}
+
+.cta {
+  margin: 0;
+  font-size: 16px;
+  color: #eaeaea;
+  text-decoration: none;
+}
+
+/* CARDS ROW */
+.cards-row {
+  margin-top: 24px;
+}
+
+/* two cards side-by-side */
+.card {
+  background: #fff;
+  width: 48%;
+  padding: 28px 32px;
+  box-sizing: border-box;
+}
+
+/* card text */
+h2 {
+  margin: 0 0 18px 0;
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.desc {
+  margin: 0 0 24px 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #3a3a3a;
+}
+
+.read {
+  margin: 0;
+  font-size: 14px;
+  color: #333;
+  text-decoration: none;
+}
+
+/* basic stack on small screens */
+@media (max-width: 900px) {
+  .row { display: block; }
+  .hero-left,
+  .hero-right,
+  .card { width: 100%; height: auto; }
+}
